@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="168" viewBox="0 0 860 168" role="img" aria-label="Animated circuit board with pulsing traces">
+  <rect width="860" height="168" rx="16" fill="#0d1117" stroke="#30363d"/>
+
+  <g fill="none" stroke="#1f6feb" stroke-width="2" opacity="0.85">
+    <path d="M40 84 H180 V40 H320 V128 H470 V84 H620 V40 H820"/>
+    <path d="M40 128 H140 V84 H260 V40 H400 V128 H540 V84 H700 V128 H820"/>
+    <path d="M90 40 H90 V128"/>
+    <path d="M360 40 V128"/>
+    <path d="M580 40 V128"/>
+    <path d="M760 40 V128"/>
+  </g>
+
+  <g fill="#58a6ff">
+    <circle cx="180" cy="84" r="5"/>
+    <circle cx="320" cy="40" r="5"/>
+    <circle cx="470" cy="128" r="5"/>
+    <circle cx="620" cy="84" r="5"/>
+    <circle cx="260" cy="40" r="5"/>
+    <circle cx="540" cy="84" r="5"/>
+    <circle cx="700" cy="128" r="5"/>
+  </g>
+
+  <g>
+    <circle r="4.5" fill="#7ee787">
+      <animateMotion dur="5.4s" repeatCount="indefinite" path="M40 84 H180 V40 H320 V128 H470 V84 H620 V40 H820"/>
+    </circle>
+    <circle r="4.5" fill="#79c0ff">
+      <animateMotion dur="6.2s" repeatCount="indefinite" path="M40 128 H140 V84 H260 V40 H400 V128 H540 V84 H700 V128 H820"/>
+    </circle>
+    <circle r="3.5" fill="#d2a8ff">
+      <animateMotion dur="3.8s" repeatCount="indefinite" path="M90 40 V128"/>
+    </circle>
+  </g>
+
+  <g font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#8b949e">
+    <text x="28" y="28">CPU</text>
+    <text x="300" y="28">BUS</text>
+    <text x="600" y="28">NET</text>
+    <text x="792" y="156">I/O</text>
+  </g>
+</svg>
