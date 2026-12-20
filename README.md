@@ -157,12 +157,6 @@ I contribute upstream to open-source products, including **YC-backed developer t
 <br/>
 
 <div align="center">
-  <img src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=shubhvarshney30&theme=tokyonight&stats=true" alt="3D isometric contribution graph" width="100%"/>
-</div>
-
-<br/>
-
-<div align="center">
   <a href="https://gitcity.natrajx.in/shubhvarshney30">
     <img src="https://gitcity.natrajx.in/api/svg?u=shubhvarshney30&theme=aurora" alt="GitCity contribution skyline" width="100%"/>
   </a>
