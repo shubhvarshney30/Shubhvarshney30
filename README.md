@@ -16,8 +16,8 @@
 
   <img src="https://komarev.com/ghpvc/?username=shubhvarshney30&label=Profile%20views&color=58a6ff&style=for-the-badge" alt="Profile views"/>
   &nbsp;
-  <a href="https://shubh-varshney.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  <a href="https://shubhvarshney.cv">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
   </a>
   &nbsp;
   <a href="mailto:shubhvars2006@gmail.com">
@@ -26,6 +26,10 @@
   &nbsp;
   <a href="https://leetcode.com/Shubh_Varshney">
     <img src="https://img.shields.io/badge/LeetCode-546%20solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/>
+  </a>
+  &nbsp;
+  <a href="https://x.com/Shubhh_twts">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
   </a>
 
 </div>
@@ -217,8 +221,8 @@ A snake crawls the contribution grid and eats the activity cells. The palette sw
     <img src="https://img.shields.io/badge/Explore_all_repos-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="All repos"/>
   </a>
   &nbsp;
-  <a href="https://shubh-varshney.vercel.app/">
-    <img src="https://img.shields.io/badge/Full_portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  <a href="https://shubhvarshney.cv">
+    <img src="https://img.shields.io/badge/Full_portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
   </a>
 </p>
 
@@ -253,13 +257,15 @@ A snake crawls the contribution grid and eats the activity cells. The palette sw
 ### Connect
 
 <p align="center">
-  <a href="https://shubh-varshney.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://shubhvarshney.cv"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   &nbsp;
   <a href="mailto:shubhvars2006@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
   &nbsp;
   <a href="https://github.com/shubhvarshney30"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   &nbsp;
   <a href="https://www.linkedin.com/in/shubh-varshney-25b897314/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  &nbsp;
+  <a href="https://x.com/Shubhh_twts"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
   &nbsp;
   <a href="https://leetcode.com/Shubh_Varshney"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 </p>
